@@ -1,0 +1,6 @@
+{
+  "name": "Mesa de Dominó — Parejas",
+  "description": "Aplicación de registro de partidas de dominó en parejas con marcador en tiempo real, gestión de jugadores e historial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
